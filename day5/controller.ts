@@ -109,4 +109,16 @@ export async function handleAssignTicket(
   res.json({ message: `Ticket of id: ${ticket.id} was updated` });
 }
 
-export function handleDeleteTicket() {}
+export async function handleDeleteTicket(
+  req: Request<{ id: string }>,
+  res: Response,
+) {
+  const id = req.params.id;
+  const json: TicketJSON = await fetchJSON();
+  const updatedJson = {
+    payload: json.payload.filter((each) => each.id !== id),
+  };
+  await updateJSON(updatedJson);
+
+  res.json({ message: `Ticket of id: ${id} was updated` });
+}
