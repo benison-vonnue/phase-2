@@ -72,6 +72,9 @@ export async function handleUpdateStatus(
   if (!body) {
     throw new HTTPError("Invalid input", 400);
   }
+  if (!body.status) {
+    throw new HTTPError("Invalid input", 400);
+  }
   const json: TicketJSON = await fetchJSON();
   const ticket = json.payload.find((each) => each.id === id);
   if (!ticket) {
@@ -83,6 +86,27 @@ export async function handleUpdateStatus(
   res.json({ message: `Ticket of id: ${ticket.id} was updated` });
 }
 
-export function handleAssignTicket() {}
+export async function handleAssignTicket(
+  req: Request<{ id: string }>,
+  res: Response,
+) {
+  const id = req.params.id;
+  const body: { assignee: string } = req.body;
+  if (!body) {
+    throw new HTTPError("Invalid input", 400);
+  }
+  if (!body.assignee) {
+    throw new HTTPError("Invalid input", 400);
+  }
+  const json: TicketJSON = await fetchJSON();
+  const ticket = json.payload.find((each) => each.id === id);
+  if (!ticket) {
+    throw new HTTPError("Id not found, Invalid id", 404);
+  }
+  ticket.assignee = body.assignee;
+  await updateJSON(json);
+
+  res.json({ message: `Ticket of id: ${ticket.id} was updated` });
+}
 
 export function handleDeleteTicket() {}
