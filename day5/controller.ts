@@ -8,7 +8,10 @@ import {
 } from "./types.ts";
 import { fetchJSON, updateJSON } from "./utils.ts";
 
-export async function handleListTickets(req: Request, res: Response) {}
+export async function handleListTickets(req: Request, res: Response) {
+  const data: TicketJSON = await fetchJSON();
+  res.json(data.payload);
+}
 
 export async function handleCreateTicket(req: Request, res: Response) {}
 
