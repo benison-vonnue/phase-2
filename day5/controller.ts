@@ -6,12 +6,12 @@ import {
   RequestBodyTicket,
   Ticket,
   Status,
-} from "./types.ts";
-import { fetchJSON, updateJSON } from "./utils.ts";
+} from "./types";
+import { fetchJSON, updateJSON } from "./utils";
 
 export async function handleListTickets(req: Request, res: Response) {
   const data: TicketJSON = await fetchJSON();
-  res.json(data.payload);
+  res.json(data);
 }
 
 export async function handleCreateTicket(req: Request, res: Response) {
@@ -120,5 +120,5 @@ export async function handleDeleteTicket(
   };
   await updateJSON(updatedJson);
 
-  res.json({ message: `Ticket of id: ${id} was updated` });
+  res.json({ message: `Ticket of id: ${id} was deleted` });
 }

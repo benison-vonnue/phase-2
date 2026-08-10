@@ -1,6 +1,6 @@
 import express, { type Express, type Request, type Response } from "express";
-import tickets from "./routes.ts";
-import { errorHandler, logger, notFound } from "./middleware.ts";
+import tickets from "./routes";
+import { errorHandler, logger, notFound } from "./middleware";
 
 const app: Express = express();
 
