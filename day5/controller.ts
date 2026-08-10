@@ -5,6 +5,7 @@ import {
   TicketJSON,
   RequestBodyTicket,
   Ticket,
+  Status,
 } from "./types.ts";
 import { fetchJSON, updateJSON } from "./utils.ts";
 
@@ -57,13 +58,30 @@ export async function handleViewTicket(
   const json: TicketJSON = await fetchJSON();
   const ticket = json.payload.find((each) => each.id === id);
   if (!ticket) {
-    console.log(ticket);
     throw new HTTPError("Id not found, Invalid id", 404);
   }
   res.json(ticket);
 }
 
-export function handleUpdateStatus() {}
+export async function handleUpdateStatus(
+  req: Request<{ id: string }>,
+  res: Response,
+) {
+  const id = req.params.id;
+  const body: { status: Status } = req.body;
+  if (!body) {
+    throw new HTTPError("Invalid input", 400);
+  }
+  const json: TicketJSON = await fetchJSON();
+  const ticket = json.payload.find((each) => each.id === id);
+  if (!ticket) {
+    throw new HTTPError("Id not found, Invalid id", 404);
+  }
+  ticket.status = body.status;
+  await updateJSON(json);
+
+  res.json({ message: `Ticket of id: ${ticket.id} was updated` });
+}
 
 export function handleAssignTicket() {}
 

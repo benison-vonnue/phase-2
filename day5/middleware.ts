@@ -12,6 +12,8 @@ export function errorHandler(
     res.json({ message: err.message });
   } else {
     console.error(err.message);
+    res.status(500);
+    res.json({ message: err.message });
   }
 }
 
