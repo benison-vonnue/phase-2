@@ -49,7 +49,19 @@ export async function handleCreateTicket(req: Request, res: Response) {
   res.json({ message: `Ticket of id: ${ticket.id} was added` });
 }
 
-export function handleViewTicket() {}
+export async function handleViewTicket(
+  req: Request<{ id: string }>,
+  res: Response,
+) {
+  const id = req.params.id;
+  const json: TicketJSON = await fetchJSON();
+  const ticket = json.payload.find((each) => each.id === id);
+  if (!ticket) {
+    console.log(ticket);
+    throw new HTTPError("Id not found, Invalid id", 404);
+  }
+  res.json(ticket);
+}
 
 export function handleUpdateStatus() {}
 

@@ -2,13 +2,17 @@ import { type Request, type Response, type NextFunction } from "express";
 import { HTTPError } from "./types";
 
 export function errorHandler(
-  err: HTTPError,
+  err: Error,
   req: Request,
   res: Response,
   next: NextFunction,
 ) {
-  res.status(err.statusCode);
-  res.json({ message: err.message });
+  if (err instanceof HTTPError) {
+    res.status(err.statusCode);
+    res.json({ message: err.message });
+  } else {
+    console.error(err.message);
+  }
 }
 
 export function notFound() {
