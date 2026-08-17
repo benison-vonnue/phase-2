@@ -1,0 +1,21 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "@babel/preset-typescript": "^8.0.1",
+    "@jest/globals": "^30.4.1",
+    "@types/node": "^26.1.2",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2",
+    "tsx": "^4.23.6"
+  },
+  "scripts": {
+    "test": "jest",
+    "dev": "tsc && node index.js view:tasks",
+    "view:tasks": "tsc && node index.js view:tasks",
+    "add:tasks": "tsc && node index.js add:tasks",
+    "delete:tasks": "tsc && node index.js delete:tasks",
+    "updateProgress:tasks": "tsc && node index.js updateProgress:tasks"
+  }
+}
