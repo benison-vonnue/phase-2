@@ -7,7 +7,7 @@ function ProjectSection() {
     <section>
       <h2>Recent Projects</h2>
       {projects.length === 0 ? (
-        <EmptyState />
+        <EmptyState content="No projects found" />
       ) : (
         <div className={styles.projectContainer}>
           {projects.map((each) => (

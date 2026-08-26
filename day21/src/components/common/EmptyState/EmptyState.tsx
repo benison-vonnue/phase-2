@@ -1,7 +1,11 @@
 import styles from "./EmptyState.module.css";
 
-function EmptyState() {
-  return <div className={styles.emptyState}>No issues found.</div>;
+interface EmptyStateProps {
+  content?: string;
+}
+
+function EmptyState({ content = "No issue found" }: EmptyStateProps) {
+  return <div className={styles.emptyState}>{content}</div>;
 }
 
 export default EmptyState;
