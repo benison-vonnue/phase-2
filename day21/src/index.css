@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Google Sans";
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+#root {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
