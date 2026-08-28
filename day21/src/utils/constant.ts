@@ -1,0 +1,92 @@
+export const projects = [
+  {
+    id: "2d766eb4-5a50-4409-84d6-c73fa39c778c",
+    date: "20/01/26",
+    status: "active",
+    title: "Alpha Dashboard",
+    description: "Real-time analytics dashboard for user metrics",
+    progress: "60%",
+    tags: ["alpha"],
+  },
+  {
+    id: "8f3b6c2d-1a94-4b50-9c1a-2e4f5a6b7c8d",
+    date: "12/02/26",
+    status: "active",
+    title: "Beta Mobile App",
+    description: "iOS and Android client for seamless on-the-go communication",
+    progress: "45%",
+    tags: ["beta", "mobile"],
+  },
+  {
+    id: "4e5f6a7b-8c9d-0e1f-2a3b-4c5d6e7f8a9b",
+    date: "05/03/26",
+    status: "completed",
+    title: "Gamma API Gateway",
+    description:
+      "High-throughput microservices router and authentication layer",
+    progress: "100%",
+    tags: ["gamma", "backend"],
+  },
+  {
+    id: "3c2b1a0f-9e8d-7c6b-5a4f-3e2d1c0b9a8f",
+    date: "28/04/26",
+    status: "paused",
+    title: "Delta Analytics",
+    description: "Data warehousing pipeline and predictive modeling engine",
+    progress: "15%",
+    tags: ["delta", "data"],
+  },
+  {
+    id: "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d",
+    date: "19/05/26",
+    status: "active",
+    title: "Epsilon Security",
+    description:
+      "End-to-end encryption compliance and automated vulnerability patching",
+    progress: "80%",
+    tags: ["epsilon", "security"],
+  },
+];
+
+export const issues = [
+  {
+    id: "4ea804a5-9097-4f6c-9578-6b3ea72df55d",
+    title: "Memory leak in dashboard charts during rapid date range switching",
+    tags: ["bug", "frontend", "high-priority"],
+    time: "Opened 15 hours ago",
+    createdBy: "arjun73",
+    overdue: false,
+  },
+  {
+    id: "9b1c2d3e-4f5a-6b7c-8d9e-0f1a2b3c4d5e",
+    title: "Implement OAuth2 provider support for GitHub and Google logins",
+    tags: ["feature", "auth", "security"],
+    time: "Opened 2 days ago",
+    createdBy: "sarah_dev",
+    overdue: true,
+  },
+  {
+    id: "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+    title: "Database connection pool exhaustion under peak load tests",
+    tags: ["bug", "backend", "critical"],
+    time: "Opened 3 hours ago",
+    createdBy: "ops_guru",
+    overdue: false,
+  },
+  {
+    id: "8f7e6d5c-4b3a-2f1e-0d9c-8b7a6f5e4d3c",
+    title: "Update API endpoint documentation for project status updates",
+    tags: ["documentation", "low-priority"],
+    time: "Opened 5 days ago",
+    createdBy: "elena_m",
+    overdue: true,
+  },
+  {
+    id: "5c6d7e8f-9a0b-1c2d-3e4f-5a6b7c8d9e0f",
+    title: "Mobile responsive layouts breaking on iPhone SE screen dimensions",
+    tags: ["bug", "ui/ux", "css"],
+    time: "Opened 22 hours ago",
+    createdBy: "design_pro",
+    overdue: false,
+  },
+];
