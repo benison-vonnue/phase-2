@@ -90,65 +90,75 @@ function FilterMenu({ filterOptions, setFilterOptions }: FilterMenuProps) {
   return (
     <div className={styles.filterMenu}>
       <form className={styles.form} onReset={handleReset}>
-        <div className={styles.inputContainer}>
+        <div className={styles.container}>
           <div className={styles.filterInputContainer}>
-            <label>Search</label>
-            <input
-              className={styles.input}
-              ref={searchRef}
-              onChange={handleSearch}
-            />
-            <label>Priority</label>
-            <select
-              className={styles.input}
-              defaultValue={filterOptions.priority}
-              onChange={handlePriority}
-            >
-              <option value="" ref={priorityRef}>
-                Select Priority
-              </option>
-              <option value="low">Low</option>
-              <option value="medium">Medium</option>
-              <option value="high">High</option>
-            </select>
-            <label>Status</label>
-            <select
-              className={styles.input}
-              defaultValue={filterOptions.priority}
-              onChange={handleStatus}
-            >
-              <option value="" ref={statusRef}>
-                Select Status
-              </option>
-              <option value="open">Open</option>
-              <option value="completed">Completed</option>
-            </select>
+            <div className={styles.inputContainer}>
+              <label>Search</label>
+              <input
+                className={styles.input}
+                ref={searchRef}
+                onChange={handleSearch}
+              />
+            </div>
+            <div className={styles.inputContainer}>
+              <label>Priority</label>
+              <select
+                className={styles.input}
+                defaultValue={filterOptions.priority}
+                onChange={handlePriority}
+              >
+                <option value="" ref={priorityRef}>
+                  Select Priority
+                </option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+            <div className={styles.inputContainer}>
+              <label>Status</label>
+              <select
+                className={styles.input}
+                defaultValue={filterOptions.priority}
+                onChange={handleStatus}
+              >
+                <option value="" ref={statusRef}>
+                  Select Status
+                </option>
+                <option value="open">Open</option>
+                <option value="completed">Completed</option>
+              </select>
+            </div>
           </div>
           <div className={styles.sortInputContainer}>
-            <label>Sort By</label>
-            <select
-              className={styles.input}
-              defaultValue={""}
-              onChange={handleSortBy}
-            >
-              <option value="" ref={sortByRef}>
-                Select Field
-              </option>
-              <option value="date_time">Date & Time</option>
-              <option value="priority">Priority</option>
-              <option value="status">Status</option>
-            </select>
-            <label>Sort Direction</label>
-            <select
-              className={styles.input}
-              defaultValue={"asc"}
-              onChange={handleSortDirection}
-            >
-              <option value="asc" ref={sortDirectionRef}>
-                Ascending
-              </option>
-              <option value="desc">Descending</option>
-            </select>
+            <div className={styles.inputContainer}>
+              <label>Sort By</label>
+              <select
+                className={styles.input}
+                defaultValue={""}
+                onChange={handleSortBy}
+              >
+                <option value="" ref={sortByRef}>
+                  Select Field
+                </option>
+                <option value="date_time">Date & Time</option>
+                <option value="priority">Priority</option>
+                <option value="status">Status</option>
+              </select>
+            </div>
+            <div className={styles.inputContainer}>
+              <label>Sort Direction</label>
+              <select
+                className={styles.input}
+                defaultValue={"asc"}
+                onChange={handleSortDirection}
+              >
+                <option value="asc" ref={sortDirectionRef}>
+                  Ascending
+                </option>
+                <option value="desc">Descending</option>
+              </select>
+            </div>
           </div>
         </div>
         <button className={styles.resetBtn} type="reset">

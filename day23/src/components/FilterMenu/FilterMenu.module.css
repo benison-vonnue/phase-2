@@ -7,10 +7,11 @@
 .form {
   display: flex;
   align-items: flex-start;
+  gap: 14px;
   width: 100%;
 }
 
-.inputContainer {
+.container {
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -23,8 +24,14 @@
   gap: 14px;
 }
 
+.inputContainer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
 .input {
-  height: 100%;
+  height: 32px;
   padding: 6px;
   font-size: 14px;
   border-radius: 6px;
@@ -34,6 +41,7 @@
 }
 
 .resetBtn {
+  height: 32px;
   margin-left: auto;
   border: 1px solid rgba(0, 0, 0, 0.25);
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
@@ -41,4 +49,28 @@
   padding: 4px 6px;
   border-radius: 6px;
   font-size: 14px;
+}
+
+@media (max-width: 876px) {
+  .filterInputContainer,
+  .sortInputContainer {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 500px) {
+  .inputContainer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 450px) {
+  .form {
+    flex-direction: column;
+  }
 }

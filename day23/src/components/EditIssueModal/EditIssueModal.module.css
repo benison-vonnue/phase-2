@@ -98,3 +98,15 @@
   font-size: 14px;
   font-weight: 500;
 }
+@media (max-width: 500px) {
+  .modalContainer {
+    align-items: flex-end;
+  }
+  .modal {
+    min-width: unset;
+    width: 100%;
+  }
+  .inputSection2Col {
+    grid-template-columns: 1fr;
+  }
+}
