@@ -1,0 +1,107 @@
+.loginContainer {
+  position: fixed;
+  inset: 0;
+  background-color: #00000066;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginSection {
+  min-width: 450px;
+  background-color: #ffffff;
+  border: 1px solid #0f0f141f;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0px 12px 28px -8px #0000001a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.loginHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.loginInfo {
+  font-size: 13px;
+  color: #7a7060;
+}
+
+.loginHeader > h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inputSection1Col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.inputSection2Col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+}
+
+.inputContainer > label {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #7a7060;
+}
+
+.inputContainer > input,
+.inputContainer > select {
+  height: 40;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #ffffff;
+  border: 1px solid #0f0f141f;
+}
+
+.inputContainer > input::placeholder {
+  font-weight: 400;
+  font-size: 14px;
+  color: #7a7060;
+}
+
+.submitBtnContainer > button {
+  background-color: #1a1a1a;
+  color: white;
+  height: 40;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (max-width: 500px) {
+  .modalContainer {
+    align-items: flex-end;
+  }
+  .modal {
+    min-width: unset;
+    width: 100%;
+  }
+  .inputSection2Col {
+    grid-template-columns: 1fr;
+  }
+}

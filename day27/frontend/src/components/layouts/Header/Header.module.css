@@ -1,0 +1,17 @@
+header {
+  height: 192px;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 400;
+}
+
+@media (max-width: 450px) {
+  h1 {
+    font-size: 44px;
+  }
+}
