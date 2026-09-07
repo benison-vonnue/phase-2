@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client"
+  output = "../src/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum ProjectStatus{
+  active
+  completed
+}
+
+enum IssueStatus{
+  open @map("0")
+  resolved @map("1")
+}
+
+enum IssuePriority{
+  low @map("0")
+  medium @map("1")
+  high @map("2")
+}
+
+model User{
+  id String @id @default(uuid())
+  username String @unique
+  name String
+  avatarUrl String @default("https://i.pravatar.cc/300")
+  email String @unique
+  passwordHash String
+
+  issuesRaised Issue[]
+}
+
+model Project{
+  id String @id @default(uuid())
+  date DateTime @default(now())
+  status ProjectStatus @default(active)
+  title String 
+  description String
+  progress Int @default(0) 
+  tags String[]
+}
+
+model Issue{
+  id String @id @default(uuid())
+  title String
+  createdAt DateTime @default(now())
+  dueDate DateTime
+  tags String[]
+  status IssueStatus @default(open)
+  priority IssuePriority @default(low)
+  createdByUserId String? 
+  createdBy User? @relation(fields: [createdByUserId], references: [id], onDelete: SetNull)
+}
