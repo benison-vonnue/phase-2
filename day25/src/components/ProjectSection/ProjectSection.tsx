@@ -1,0 +1,22 @@
+import EmptyState from "../common/EmptyState";
+import ProjectCard from "../ProjectCard";
+import styles from "./ProjectSection.module.css";
+import { projects } from "../../utils/constant";
+function ProjectSection() {
+  return (
+    <section>
+      <h2>Projects</h2>
+      {projects.length === 0 ? (
+        <EmptyState content="No projects found" />
+      ) : (
+        <div className={styles.projectContainer}>
+          {projects.map((each) => (
+            <ProjectCard data={each} key={each.id} />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
+export default ProjectSection;
