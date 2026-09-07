@@ -1,0 +1,25 @@
+.profileSection {
+  width: 100%;
+  display: flex;
+}
+
+.profileHeader {
+  margin-bottom: 16px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profileContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.image {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+}
