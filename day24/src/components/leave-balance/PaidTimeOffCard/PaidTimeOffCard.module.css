@@ -1,0 +1,72 @@
+.card {
+  background-color: rgb(26, 31, 46);
+  padding: 20px;
+  border: 1px solid rgb(30, 41, 59);
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cardHeadingContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardHeading {
+  font-size: 12px;
+  color: rgb(148, 163, 184);
+}
+
+.cardSvg {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(99, 102, 241, 0.1);
+  color: rgb(99, 102, 241);
+  border-radius: 8px;
+}
+
+.cardContent {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.contentPrimary {
+  font-size: 24px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  color: rgb(226, 232, 240);
+}
+
+.contentSecondary {
+  font-size: 14px;
+  color: rgb(100, 116, 139);
+  font-weight: 500;
+}
+
+.progressBarContainer {
+  background-color: rgb(30, 41, 59);
+  height: 6px;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progressBar {
+  background-color: rgb(99, 102, 241);
+  height: 100%;
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: rgb(100, 116, 139);
+  font-family: var(--font-mono);
+}

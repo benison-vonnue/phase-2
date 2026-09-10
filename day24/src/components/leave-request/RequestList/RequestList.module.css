@@ -1,0 +1,12 @@
+.tableRow {
+  border-bottom: 1px solid rgb(30, 41, 59);
+}
+
+.tableHead {
+  color: rgb(100, 116, 139);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  padding: 12px 16px;
+  font-size: 12px;
+  text-align: left;
+}

@@ -1,0 +1,28 @@
+.paidLeave,
+.sickLeave,
+.casualLeave,
+.unpaidLeave {
+  padding: 2px 8px;
+  font-size: 11px;
+  border-radius: 9999px;
+}
+
+.paidLeave {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: rgb(99, 102, 241);
+}
+
+.sickLeave {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: rgb(245, 158, 11);
+}
+
+.casualLeave {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: rgb(16, 185, 129);
+}
+
+.unpaidLeave {
+  background-color: rgba(100, 116, 139, 0.1);
+  color: rgb(100, 116, 139);
+}
