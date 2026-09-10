@@ -1,8 +1,8 @@
-import BalanceSection from "../../components/BalanceSection";
-import ErrorState from "../../components/ErrorState";
-import HeaderSection from "../../components/HeaderSection";
-import LeaveSection from "../../components/LeaveSection";
-import { useLeaveData } from "../../context/LeaveDataContext";
+import HeaderSection from "../../components/layout/HeaderSection";
+import BalanceSection from "../../components/leave-balance/BalanceSection";
+import LeaveSection from "../../components/leave-request/LeaveSection";
+import ErrorState from "../../components/ui/ErrorState";
+import useLeaveData from "../../hooks/useLeaveData";
 import styles from "./HomePage.module.css";
 
 const HomePage = () => {

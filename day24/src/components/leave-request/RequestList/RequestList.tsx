@@ -1,6 +1,6 @@
-import { useLeaveData } from "../../context/LeaveDataContext";
-import EmptyRequestList from "../EmptyRequestList";
-import LoadingTableCard from "../LoadingTableCard";
+import useLeaveData from "../../../hooks/useLeaveData";
+import EmptyRequestList from "../../ui/EmptyRequestList";
+import LoadingTableCard from "../../ui/LoadingTableCard";
 import TableCard from "../TableCard";
 import styles from "./RequestList.module.css";
 

@@ -1,6 +1,5 @@
 import {
   createContext,
-  useContext,
   useState,
   type Dispatch,
   type PropsWithChildren,
@@ -176,10 +175,6 @@ const LeaveDataContextProvider = ({ children }: PropsWithChildren) => {
       {children}
     </LeaveDataContext>
   );
-};
-
-export const useLeaveData = () => {
-  return useContext(LeaveDataContext);
 };
 
 export default LeaveDataContextProvider;

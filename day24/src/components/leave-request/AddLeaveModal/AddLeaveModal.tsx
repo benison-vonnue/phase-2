@@ -1,8 +1,8 @@
 import { useState, type Dispatch, type SetStateAction } from "react";
 import styles from "./AddLeaveModal.module.css";
-import { useLeaveData } from "../../context/LeaveDataContext";
-import { createLeaveRequestSchema } from "../../schemas";
 import z from "zod";
+import { createLeaveRequestSchema } from "../../../types";
+import useLeaveData from "../../../hooks/useLeaveData";
 
 interface Props {
   setOpenAddLeaveModal: Dispatch<SetStateAction<boolean>>;

@@ -1,5 +1,5 @@
-import { useLeaveData } from "../../context/LeaveDataContext";
-import classNames from "../../utils/classNames";
+import useLeaveData from "../../../hooks/useLeaveData";
+import classNames from "../../../utils/classNames";
 import styles from "./FilterMenu.module.css";
 
 const FilterMenu = () => {

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import styles from "./ActionSpan.module.css";
-import ViewRequest from "../ViewRequest";
-import { useLeaveData } from "../../context/LeaveDataContext";
+import ViewRequest from "../../leave-request/ViewRequest";
+import useLeaveData from "../../../hooks/useLeaveData";
 
 interface Props {
   status: "Approved" | "Rejected" | "Pending";

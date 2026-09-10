@@ -1,4 +1,4 @@
-import { useLeaveData } from "../../context/LeaveDataContext";
+import useLeaveData from "../../../hooks/useLeaveData";
 import styles from "./ErrorState.module.css";
 
 interface Props {

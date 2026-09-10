@@ -1,6 +1,6 @@
 import { useState } from "react";
 import styles from "./HeaderSection.module.css";
-import AddLeaveModal from "../AddLeaveModal";
+import AddLeaveModal from "../../leave-request/AddLeaveModal";
 
 const HeaderSection = () => {
   const [openAddLeaveModal, setOpenAddLeaveModal] = useState(false);

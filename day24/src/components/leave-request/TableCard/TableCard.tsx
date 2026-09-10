@@ -1,9 +1,9 @@
-import type { Leave } from "../../types";
-import classNames from "../../utils/classNames";
-import { getDate, getTotalDays } from "../../utils/dates";
-import ActionSpan from "../ActionSpan";
-import StatusSpan from "../StatusSpan";
-import TypeSpan from "../TypeSpan";
+import type { Leave } from "../../../types";
+import classNames from "../../../utils/classNames";
+import { getDate, getTotalDays } from "../../../utils/dates";
+import ActionSpan from "../../ui/ActionSpan";
+import StatusSpan from "../../ui/StatusSpan";
+import TypeSpan from "../../ui/TypeSpan";
 import styles from "./TableCard.module.css";
 
 interface Props {

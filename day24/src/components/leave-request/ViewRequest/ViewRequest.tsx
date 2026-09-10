@@ -1,8 +1,8 @@
 import type { Dispatch, SetStateAction } from "react";
-import { useLeaveData } from "../../context/LeaveDataContext";
 import styles from "./ViewRequest.module.css";
-import { getDate, getTotalDays } from "../../utils/dates";
-import type { Leave } from "../../types";
+import type { Leave } from "../../../types";
+import { getDate, getTotalDays } from "../../../utils/dates";
+import useLeaveData from "../../../hooks/useLeaveData";
 
 interface Props {
   id: string;

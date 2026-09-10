@@ -1,6 +1,6 @@
-import { useLeaveData } from "../../context/LeaveDataContext";
+import useLeaveData from "../../../hooks/useLeaveData";
+import LoadingBalanceCard from "../../ui/LoadingBalanceCard";
 import CasualLeaveCard from "../CasualLeaveCard";
-import LoadingBalanceCard from "../LoadingBalanceCard";
 import PaidTimeOffCard from "../PaidTimeOffCard";
 import SickLeaveCard from "../SickLeaveCard";
 import UnpaidLeaveCard from "../UnpaidLeaveCard";
