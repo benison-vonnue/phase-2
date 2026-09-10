@@ -1,0 +1,14 @@
+.tableData {
+  padding: 12px 16px;
+}
+
+.tableRow {
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--font-mono);
+  color: rgb(148, 163, 184);
+}
+
+.tableDataDay {
+  color: rgb(226, 232, 240);
+}

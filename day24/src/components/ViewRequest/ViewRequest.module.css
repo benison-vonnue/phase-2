@@ -1,0 +1,61 @@
+.modalContainer {
+  background-color: rgba(0, 0, 0, 0.7);
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+}
+
+.modal {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(26, 31, 46);
+  border: 1px solid rgb(30, 41, 59);
+  width: 100%;
+  max-width: 24rem;
+  z-index: 10;
+  border-radius: 12px;
+}
+
+.header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(30, 41, 59);
+}
+
+.header > button {
+  height: 28px;
+  width: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.header > button:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.content {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.list > dt {
+  color: rgb(100, 116, 139);
+  font-size: 12px;
+}
